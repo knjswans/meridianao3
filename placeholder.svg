@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Simple placeholder image</title>
+  <desc id="desc">A blue sky, green hills, and a yellow sun.</desc>
+  <rect width="640" height="400" fill="#dbeafe"/>
+  <circle cx="490" cy="105" r="48" fill="#fbbf24"/>
+  <path d="M0 300 180 145l150 155z" fill="#60a5fa"/>
+  <path d="m155 300 205-205 205 205z" fill="#3b82f6"/>
+  <path d="M0 280q140-65 290 0t350 0v120H0z" fill="#34d399"/>
+  <path d="M0 335q165-65 320 0t320 0v65H0z" fill="#10b981"/>
+</svg>
